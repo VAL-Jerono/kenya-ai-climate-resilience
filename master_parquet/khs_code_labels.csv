@@ -1,0 +1,154 @@
+column_name,survey_item,code,label,tier,evidence,note
+dwelling_floor_material_code,d14 floor,1,Earth/sand,natural,FORM+DATA,Form numbers this D15; data names it d14. Form groups natural/rudimentary/finished.
+dwelling_floor_material_code,d14 floor,2,Dung,natural,FORM+DATA,Form numbers this D15; data names it d14. Form groups natural/rudimentary/finished.
+dwelling_floor_material_code,d14 floor,3,Wood planks,rudimentary,FORM+DATA,Form numbers this D15; data names it d14. Form groups natural/rudimentary/finished.
+dwelling_floor_material_code,d14 floor,4,Palm/bamboo,rudimentary,FORM+DATA,Form numbers this D15; data names it d14. Form groups natural/rudimentary/finished.
+dwelling_floor_material_code,d14 floor,5,Parquet or polished wood,finished,FORM+DATA,Form numbers this D15; data names it d14. Form groups natural/rudimentary/finished.
+dwelling_floor_material_code,d14 floor,6,Vinyl or asphalt strips,finished,FORM+DATA,Form numbers this D15; data names it d14. Form groups natural/rudimentary/finished.
+dwelling_floor_material_code,d14 floor,7,Ceramic tiles,finished,FORM+DATA,Form numbers this D15; data names it d14. Form groups natural/rudimentary/finished.
+dwelling_floor_material_code,d14 floor,8,Cement,finished,FORM+DATA,Form numbers this D15; data names it d14. Form groups natural/rudimentary/finished.
+dwelling_floor_material_code,d14 floor,9,Carpet,finished,FORM+DATA,Form numbers this D15; data names it d14. Form groups natural/rudimentary/finished.
+dwelling_floor_material_code,d14 floor,96,Other,unknown,FORM+DATA,Form numbers this D15; data names it d14. Form groups natural/rudimentary/finished.
+dwelling_wall_material_code,d15 wall,1,Cane/palm/trunks,natural,FORM+DATA,"Form numbers this D16; data names it d15. Urban/electricity anchors agree (codes 4-9 rural, 10-12 urban)."
+dwelling_wall_material_code,d15 wall,2,Dirt,natural,FORM+DATA,"Form numbers this D16; data names it d15. Urban/electricity anchors agree (codes 4-9 rural, 10-12 urban)."
+dwelling_wall_material_code,d15 wall,3,Bamboo with mud,rudimentary,FORM+DATA,"Form numbers this D16; data names it d15. Urban/electricity anchors agree (codes 4-9 rural, 10-12 urban)."
+dwelling_wall_material_code,d15 wall,4,Stone with mud,rudimentary,FORM+DATA,"Form numbers this D16; data names it d15. Urban/electricity anchors agree (codes 4-9 rural, 10-12 urban)."
+dwelling_wall_material_code,d15 wall,5,Uncovered adobe,rudimentary,FORM+DATA,"Form numbers this D16; data names it d15. Urban/electricity anchors agree (codes 4-9 rural, 10-12 urban)."
+dwelling_wall_material_code,d15 wall,6,Plywood,rudimentary,FORM+DATA,"Form numbers this D16; data names it d15. Urban/electricity anchors agree (codes 4-9 rural, 10-12 urban)."
+dwelling_wall_material_code,d15 wall,7,Cardboard,rudimentary,FORM+DATA,"Form numbers this D16; data names it d15. Urban/electricity anchors agree (codes 4-9 rural, 10-12 urban)."
+dwelling_wall_material_code,d15 wall,8,Reused wood,rudimentary,FORM+DATA,"Form numbers this D16; data names it d15. Urban/electricity anchors agree (codes 4-9 rural, 10-12 urban)."
+dwelling_wall_material_code,d15 wall,9,Iron sheets,rudimentary,FORM+DATA,"Form numbers this D16; data names it d15. Urban/electricity anchors agree (codes 4-9 rural, 10-12 urban)."
+dwelling_wall_material_code,d15 wall,10,Cement,finished,FORM+DATA,"Form numbers this D16; data names it d15. Urban/electricity anchors agree (codes 4-9 rural, 10-12 urban)."
+dwelling_wall_material_code,d15 wall,11,Stone with lime/cement,finished,FORM+DATA,"Form numbers this D16; data names it d15. Urban/electricity anchors agree (codes 4-9 rural, 10-12 urban)."
+dwelling_wall_material_code,d15 wall,12,Bricks,finished,FORM+DATA,"Form numbers this D16; data names it d15. Urban/electricity anchors agree (codes 4-9 rural, 10-12 urban)."
+dwelling_wall_material_code,d15 wall,13,Cement blocks,finished,FORM+DATA,"Form numbers this D16; data names it d15. Urban/electricity anchors agree (codes 4-9 rural, 10-12 urban)."
+dwelling_wall_material_code,d15 wall,14,Covered adobe,finished,FORM+DATA,"Form numbers this D16; data names it d15. Urban/electricity anchors agree (codes 4-9 rural, 10-12 urban)."
+dwelling_wall_material_code,d15 wall,15,Wood planks/shingles,finished,FORM+DATA,"Form numbers this D16; data names it d15. Urban/electricity anchors agree (codes 4-9 rural, 10-12 urban)."
+dwelling_wall_material_code,d15 wall,16,Offcut,finished,FORM+DATA,"Form numbers this D16; data names it d15. Urban/electricity anchors agree (codes 4-9 rural, 10-12 urban)."
+dwelling_wall_material_code,d15 wall,17,(not on form; 8 households),unknown,UNLABELLED,"Form numbers this D16; data names it d15. Urban/electricity anchors agree (codes 4-9 rural, 10-12 urban)."
+dwelling_wall_material_code,d15 wall,96,Other,unknown,FORM+DATA,"Form numbers this D16; data names it d15. Urban/electricity anchors agree (codes 4-9 rural, 10-12 urban)."
+dwelling_roof_material_code,d16 roof,1,"Natural roofing (thatch/grass/makuti, form 01)",low_natural,DATA_ANCHORED,"Form puts iron sheets at 08 but the data has 85% on code 3. Only the low tier {1,2} is usable (urban share and electricity anchors; matches form natural roofing). Request roof codebook from KNBS."
+dwelling_roof_material_code,d16 roof,2,"Natural roofing (sod/mud/dung, form 02)",low_natural,DATA_ANCHORED,"Form puts iron sheets at 08 but the data has 85% on code 3. Only the low tier {1,2} is usable (urban share and electricity anchors; matches form natural roofing). Request roof codebook from KNBS."
+dwelling_roof_material_code,d16 roof,3,Modal sheet roofing (85% of households; presumed iron sheets),standard_presumed,CONFLICT,"Form puts iron sheets at 08 but the data has 85% on code 3. Only the low tier {1,2} is usable (urban share and electricity anchors; matches form natural roofing). Request roof codebook from KNBS."
+dwelling_roof_material_code,d16 roof,4,Not graded,not_graded,CONFLICT,"Form puts iron sheets at 08 but the data has 85% on code 3. Only the low tier {1,2} is usable (urban share and electricity anchors; matches form natural roofing). Request roof codebook from KNBS."
+dwelling_roof_material_code,d16 roof,5,Not graded,not_graded,CONFLICT,"Form puts iron sheets at 08 but the data has 85% on code 3. Only the low tier {1,2} is usable (urban share and electricity anchors; matches form natural roofing). Request roof codebook from KNBS."
+dwelling_roof_material_code,d16 roof,6,Not graded,not_graded,CONFLICT,"Form puts iron sheets at 08 but the data has 85% on code 3. Only the low tier {1,2} is usable (urban share and electricity anchors; matches form natural roofing). Request roof codebook from KNBS."
+dwelling_roof_material_code,d16 roof,7,Not graded (urban 88%),not_graded,CONFLICT,"Form puts iron sheets at 08 but the data has 85% on code 3. Only the low tier {1,2} is usable (urban share and electricity anchors; matches form natural roofing). Request roof codebook from KNBS."
+dwelling_roof_material_code,d16 roof,8,Not graded (urban 85%; presumed high-end finished),not_graded,CONFLICT,"Form puts iron sheets at 08 but the data has 85% on code 3. Only the low tier {1,2} is usable (urban share and electricity anchors; matches form natural roofing). Request roof codebook from KNBS."
+dwelling_roof_material_code,d16 roof,96,Other,unknown,CONFLICT,"Form puts iron sheets at 08 but the data has 85% on code 3. Only the low tier {1,2} is usable (urban share and electricity anchors; matches form natural roofing). Request roof codebook from KNBS."
+household_raw__c01_1,c01_1 main drinking water,1,Water service provider (piped),piped_provider,FORM+DATA,"Form lists 12 categories, data has 11. Codes 1, 10 (rural, 30 min), 11 (92% urban) are anchored; 2-9 follow form order shifted by one (owned/community tube well assumed merged) and stay provisional. Do not use paper numbering directly."
+household_raw__c01_1,c01_1 main drinking water,2,Tube well/borehole (owned+community merged?),borehole,DATA_ANCHORED,"Form lists 12 categories, data has 11. Codes 1, 10 (rural, 30 min), 11 (92% urban) are anchored; 2-9 follow form order shifted by one (owned/community tube well assumed merged) and stay provisional. Do not use paper numbering directly."
+household_raw__c01_1,c01_1 main drinking water,3,Protected dug well,dug_protected,DATA_ANCHORED,"Form lists 12 categories, data has 11. Codes 1, 10 (rural, 30 min), 11 (92% urban) are anchored; 2-9 follow form order shifted by one (owned/community tube well assumed merged) and stay provisional. Do not use paper numbering directly."
+household_raw__c01_1,c01_1 main drinking water,4,Unprotected dug well,dug_unprotected,DATA_ANCHORED,"Form lists 12 categories, data has 11. Codes 1, 10 (rural, 30 min), 11 (92% urban) are anchored; 2-9 follow form order shifted by one (owned/community tube well assumed merged) and stay provisional. Do not use paper numbering directly."
+household_raw__c01_1,c01_1 main drinking water,5,Protected spring,spring_protected,DATA_ANCHORED,"Form lists 12 categories, data has 11. Codes 1, 10 (rural, 30 min), 11 (92% urban) are anchored; 2-9 follow form order shifted by one (owned/community tube well assumed merged) and stay provisional. Do not use paper numbering directly."
+household_raw__c01_1,c01_1 main drinking water,6,Unprotected spring,spring_unprotected,DATA_ANCHORED,"Form lists 12 categories, data has 11. Codes 1, 10 (rural, 30 min), 11 (92% urban) are anchored; 2-9 follow form order shifted by one (owned/community tube well assumed merged) and stay provisional. Do not use paper numbering directly."
+household_raw__c01_1,c01_1 main drinking water,7,Rainwater,rainwater,DATA_ANCHORED,"Form lists 12 categories, data has 11. Codes 1, 10 (rural, 30 min), 11 (92% urban) are anchored; 2-9 follow form order shifted by one (owned/community tube well assumed merged) and stay provisional. Do not use paper numbering directly."
+household_raw__c01_1,c01_1 main drinking water,8,Tanker truck,tanker,DATA_ANCHORED,"Form lists 12 categories, data has 11. Codes 1, 10 (rural, 30 min), 11 (92% urban) are anchored; 2-9 follow form order shifted by one (owned/community tube well assumed merged) and stay provisional. Do not use paper numbering directly."
+household_raw__c01_1,c01_1 main drinking water,9,Cart with small tank,cart,DATA_ANCHORED,"Form lists 12 categories, data has 11. Codes 1, 10 (rural, 30 min), 11 (92% urban) are anchored; 2-9 follow form order shifted by one (owned/community tube well assumed merged) and stay provisional. Do not use paper numbering directly."
+household_raw__c01_1,c01_1 main drinking water,10,Surface water (river/dam/lake/pond/stream/canal),surface,DATA_ANCHORED,"Form lists 12 categories, data has 11. Codes 1, 10 (rural, 30 min), 11 (92% urban) are anchored; 2-9 follow form order shifted by one (owned/community tube well assumed merged) and stay provisional. Do not use paper numbering directly."
+household_raw__c01_1,c01_1 main drinking water,11,Packaged bottled water,bottled,DATA_ANCHORED,"Form lists 12 categories, data has 11. Codes 1, 10 (rural, 30 min), 11 (92% urban) are anchored; 2-9 follow form order shifted by one (owned/community tube well assumed merged) and stay provisional. Do not use paper numbering directly."
+household_raw__c01_1,c01_1 main drinking water,96,Other,unknown,FORM+DATA,"Form lists 12 categories, data has 11. Codes 1, 10 (rural, 30 min), 11 (92% urban) are anchored; 2-9 follow form order shifted by one (owned/community tube well assumed merged) and stay provisional. Do not use paper numbering directly."
+household_raw__c04,c04 toilet,1,Flush to piped sewer,improved,FORM+DATA,"Labels FORM+DATA (14 codes both). The improved/unimproved/none grouping is a JMP-style convention, not from KNBS: edit here if you adopt a different standard."
+household_raw__c04,c04 toilet,2,Flush to septic tank,improved,FORM+DATA,"Labels FORM+DATA (14 codes both). The improved/unimproved/none grouping is a JMP-style convention, not from KNBS: edit here if you adopt a different standard."
+household_raw__c04,c04 toilet,3,Flush to pit latrine,improved,FORM+DATA,"Labels FORM+DATA (14 codes both). The improved/unimproved/none grouping is a JMP-style convention, not from KNBS: edit here if you adopt a different standard."
+household_raw__c04,c04 toilet,4,Flush to cess pool,improved,FORM+DATA,"Labels FORM+DATA (14 codes both). The improved/unimproved/none grouping is a JMP-style convention, not from KNBS: edit here if you adopt a different standard."
+household_raw__c04,c04 toilet,5,Flush to somewhere else,unimproved,FORM+DATA,"Labels FORM+DATA (14 codes both). The improved/unimproved/none grouping is a JMP-style convention, not from KNBS: edit here if you adopt a different standard."
+household_raw__c04,c04 toilet,6,Ventilated improved pit latrine (VIP),improved,FORM+DATA,"Labels FORM+DATA (14 codes both). The improved/unimproved/none grouping is a JMP-style convention, not from KNBS: edit here if you adopt a different standard."
+household_raw__c04,c04 toilet,7,Pit latrine with slab,improved,FORM+DATA,"Labels FORM+DATA (14 codes both). The improved/unimproved/none grouping is a JMP-style convention, not from KNBS: edit here if you adopt a different standard."
+household_raw__c04,c04 toilet,8,Pit latrine without slab/open pit,unimproved,FORM+DATA,"Labels FORM+DATA (14 codes both). The improved/unimproved/none grouping is a JMP-style convention, not from KNBS: edit here if you adopt a different standard."
+household_raw__c04,c04 toilet,9,Composting toilet,improved,FORM+DATA,"Labels FORM+DATA (14 codes both). The improved/unimproved/none grouping is a JMP-style convention, not from KNBS: edit here if you adopt a different standard."
+household_raw__c04,c04 toilet,10,Biodigester,improved,FORM+DATA,"Labels FORM+DATA (14 codes both). The improved/unimproved/none grouping is a JMP-style convention, not from KNBS: edit here if you adopt a different standard."
+household_raw__c04,c04 toilet,11,Bucket toilet,unimproved,FORM+DATA,"Labels FORM+DATA (14 codes both). The improved/unimproved/none grouping is a JMP-style convention, not from KNBS: edit here if you adopt a different standard."
+household_raw__c04,c04 toilet,12,Hanging toilet/latrine,unimproved,FORM+DATA,"Labels FORM+DATA (14 codes both). The improved/unimproved/none grouping is a JMP-style convention, not from KNBS: edit here if you adopt a different standard."
+household_raw__c04,c04 toilet,13,No facility/bush/field,none,FORM+DATA,"Labels FORM+DATA (14 codes both). The improved/unimproved/none grouping is a JMP-style convention, not from KNBS: edit here if you adopt a different standard."
+household_raw__c04,c04 toilet,96,Other,unknown,FORM+DATA,"Labels FORM+DATA (14 codes both). The improved/unimproved/none grouping is a JMP-style convention, not from KNBS: edit here if you adopt a different standard."
+household_raw__c08,c08 grid connection,1,Connected to main grid (data recode of form 1 Yes),connected,FORM+DATA,"Form codes Yes=1, No=2; data stores 1/0."
+household_raw__c08,c08 grid connection,0,Not connected (data recode of form 2 No),not_connected,FORM+DATA,"Form codes Yes=1, No=2; data stores 1/0."
+household_raw__c10,c10 lighting energy,1,Main grid (KPLC),electricity,FORM+DATA,13 codes in form and data; code 1 has 100% grid electricity.
+household_raw__c10,c10 lighting energy,2,Mini grid (private),electricity,FORM+DATA,13 codes in form and data; code 1 has 100% grid electricity.
+household_raw__c10,c10 lighting energy,3,Generator,electricity,FORM+DATA,13 codes in form and data; code 1 has 100% grid electricity.
+household_raw__c10,c10 lighting energy,4,Solar system/panels,solar,FORM+DATA,13 codes in form and data; code 1 has 100% grid electricity.
+household_raw__c10,c10 lighting energy,5,Solar-charged battery/torch/spotlight/lamp,solar_lamp,FORM+DATA,13 codes in form and data; code 1 has 100% grid electricity.
+household_raw__c10,c10 lighting energy,6,Wind,other_clean,FORM+DATA,13 codes in form and data; code 1 has 100% grid electricity.
+household_raw__c10,c10 lighting energy,7,Biogas,other_clean,FORM+DATA,13 codes in form and data; code 1 has 100% grid electricity.
+household_raw__c10,c10 lighting energy,8,Kerosene/paraffin lamp,fuel_lighting,FORM+DATA,13 codes in form and data; code 1 has 100% grid electricity.
+household_raw__c10,c10 lighting energy,9,Charcoal,fuel_lighting,FORM+DATA,13 codes in form and data; code 1 has 100% grid electricity.
+household_raw__c10,c10 lighting energy,10,Wood,fuel_lighting,FORM+DATA,13 codes in form and data; code 1 has 100% grid electricity.
+household_raw__c10,c10 lighting energy,11,Candle,fuel_lighting,FORM+DATA,13 codes in form and data; code 1 has 100% grid electricity.
+household_raw__c10,c10 lighting energy,12,None,none,FORM+DATA,13 codes in form and data; code 1 has 100% grid electricity.
+household_raw__c10,c10 lighting energy,96,Other,unknown,FORM+DATA,13 codes in form and data; code 1 has 100% grid electricity.
+household_raw__c11,c11 cooking energy,1,Electricity (main grid),clean,FORM+DATA,Clean/polluting split follows the usual clean-fuel convention (CONVENTION). Codes 5 and 14 read from a garbled form layout; confirm.
+household_raw__c11,c11 cooking energy,2,Electricity (mini grid),clean,FORM_ONLY,Clean/polluting split follows the usual clean-fuel convention (CONVENTION). Codes 5 and 14 read from a garbled form layout; confirm.
+household_raw__c11,c11 cooking energy,3,Electricity (generator),clean,FORM_ONLY,Clean/polluting split follows the usual clean-fuel convention (CONVENTION). Codes 5 and 14 read from a garbled form layout; confirm.
+household_raw__c11,c11 cooking energy,4,Solar,clean,FORM_ONLY,Clean/polluting split follows the usual clean-fuel convention (CONVENTION). Codes 5 and 14 read from a garbled form layout; confirm.
+household_raw__c11,c11 cooking energy,5,Wind-linked electricity (form text garbled),clean,FORM_ONLY,Clean/polluting split follows the usual clean-fuel convention (CONVENTION). Codes 5 and 14 read from a garbled form layout; confirm.
+household_raw__c11,c11 cooking energy,6,Biogas,clean,FORM+DATA,Clean/polluting split follows the usual clean-fuel convention (CONVENTION). Codes 5 and 14 read from a garbled form layout; confirm.
+household_raw__c11,c11 cooking energy,7,LPG (gas),clean,FORM+DATA,Clean/polluting split follows the usual clean-fuel convention (CONVENTION). Codes 5 and 14 read from a garbled form layout; confirm.
+household_raw__c11,c11 cooking energy,8,Ethanol,clean,FORM+DATA,Clean/polluting split follows the usual clean-fuel convention (CONVENTION). Codes 5 and 14 read from a garbled form layout; confirm.
+household_raw__c11,c11 cooking energy,9,Firewood and wood products,polluting,FORM+DATA,Clean/polluting split follows the usual clean-fuel convention (CONVENTION). Codes 5 and 14 read from a garbled form layout; confirm.
+household_raw__c11,c11 cooking energy,10,Processed biomass (pellets/woodchips),polluting,FORM_ONLY,Clean/polluting split follows the usual clean-fuel convention (CONVENTION). Codes 5 and 14 read from a garbled form layout; confirm.
+household_raw__c11,c11 cooking energy,11,Charcoal,polluting,FORM+DATA,Clean/polluting split follows the usual clean-fuel convention (CONVENTION). Codes 5 and 14 read from a garbled form layout; confirm.
+household_raw__c11,c11 cooking energy,12,Agricultural crop residue,polluting,FORM_ONLY,Clean/polluting split follows the usual clean-fuel convention (CONVENTION). Codes 5 and 14 read from a garbled form layout; confirm.
+household_raw__c11,c11 cooking energy,13,Animal dung/waste,polluting,FORM_ONLY,Clean/polluting split follows the usual clean-fuel convention (CONVENTION). Codes 5 and 14 read from a garbled form layout; confirm.
+household_raw__c11,c11 cooking energy,14,Not applicable (does not cook),not_applicable,FORM_ONLY,Clean/polluting split follows the usual clean-fuel convention (CONVENTION). Codes 5 and 14 read from a garbled form layout; confirm.
+household_raw__c11,c11 cooking energy,15,(not on form; 39 households),unknown,UNLABELLED,Clean/polluting split follows the usual clean-fuel convention (CONVENTION). Codes 5 and 14 read from a garbled form layout; confirm.
+household_raw__c11,c11 cooking energy,96,Other,unknown,FORM_ONLY,Clean/polluting split follows the usual clean-fuel convention (CONVENTION). Codes 5 and 14 read from a garbled form layout; confirm.
+household_raw__e03,e03 solid-waste disposal,1,Collected by county government,collected,FORM+DATA,"e03 is WASTE, not cooking fuel (the old DDI_request mislabels it). Urban shares 92-99% on codes 1-4."
+household_raw__e03,e03 solid-waste disposal,2,Collected by community association,collected,FORM+DATA,"e03 is WASTE, not cooking fuel (the old DDI_request mislabels it). Urban shares 92-99% on codes 1-4."
+household_raw__e03,e03 solid-waste disposal,3,Collected by private company,collected,FORM+DATA,"e03 is WASTE, not cooking fuel (the old DDI_request mislabels it). Urban shares 92-99% on codes 1-4."
+household_raw__e03,e03 solid-waste disposal,4,Collected by youth group,collected,FORM+DATA,"e03 is WASTE, not cooking fuel (the old DDI_request mislabels it). Urban shares 92-99% on codes 1-4."
+household_raw__e03,e03 solid-waste disposal,5,Dumped in the compound,unmanaged,FORM+DATA,"e03 is WASTE, not cooking fuel (the old DDI_request mislabels it). Urban shares 92-99% on codes 1-4."
+household_raw__e03,e03 solid-waste disposal,6,Dumped in street/vacant plot/drain,unmanaged,FORM+DATA,"e03 is WASTE, not cooking fuel (the old DDI_request mislabels it). Urban shares 92-99% on codes 1-4."
+household_raw__e03,e03 solid-waste disposal,7,Dumped in a pit,onsite,FORM+DATA,"e03 is WASTE, not cooking fuel (the old DDI_request mislabels it). Urban shares 92-99% on codes 1-4."
+household_raw__e03,e03 solid-waste disposal,8,Dumped in the latrine,onsite,FORM+DATA,"e03 is WASTE, not cooking fuel (the old DDI_request mislabels it). Urban shares 92-99% on codes 1-4."
+household_raw__e03,e03 solid-waste disposal,9,Burnt in open,onsite,FORM+DATA,"e03 is WASTE, not cooking fuel (the old DDI_request mislabels it). Urban shares 92-99% on codes 1-4."
+household_raw__e03,e03 solid-waste disposal,10,Buried,onsite,FORM+DATA,"e03 is WASTE, not cooking fuel (the old DDI_request mislabels it). Urban shares 92-99% on codes 1-4."
+household_raw__e03,e03 solid-waste disposal,96,Other,unknown,FORM+DATA,"e03 is WASTE, not cooking fuel (the old DDI_request mislabels it). Urban shares 92-99% on codes 1-4."
+land_tenure_system_code_first,i05 land tenure system,1,Freehold,secure,FORM+DATA,Data holds codes 1-4 only.
+land_tenure_system_code_first,i05 land tenure system,2,Leasehold,secure,FORM+DATA,Data holds codes 1-4 only.
+land_tenure_system_code_first,i05 land tenure system,3,Customary,customary,FORM+DATA,Data holds codes 1-4 only.
+land_tenure_system_code_first,i05 land tenure system,4,Squatting,insecure,FORM+DATA,Data holds codes 1-4 only.
+land_tenure_system_code_first,i05 land tenure system,98,Don't know,unknown,FORM+DATA,Data holds codes 1-4 only.
+land_document_type_code_first,i06 land document,1,Title deed,formal,FORM+DATA,Formal/intermediate/weak grouping is an analyst convention.
+land_document_type_code_first,i06 land document,2,Certificate of lease,formal,FORM+DATA,Formal/intermediate/weak grouping is an analyst convention.
+land_document_type_code_first,i06 land document,3,Short term lease,formal,FORM+DATA,Formal/intermediate/weak grouping is an analyst convention.
+land_document_type_code_first,i06 land document,4,Sectional title,formal,FORM+DATA,Formal/intermediate/weak grouping is an analyst convention.
+land_document_type_code_first,i06 land document,5,Transfer deed,intermediate,FORM+DATA,Formal/intermediate/weak grouping is an analyst convention.
+land_document_type_code_first,i06 land document,6,Power of attorney,intermediate,FORM+DATA,Formal/intermediate/weak grouping is an analyst convention.
+land_document_type_code_first,i06 land document,7,Trust deed,intermediate,FORM+DATA,Formal/intermediate/weak grouping is an analyst convention.
+land_document_type_code_first,i06 land document,8,Settlement scheme,intermediate,FORM+DATA,Formal/intermediate/weak grouping is an analyst convention.
+land_document_type_code_first,i06 land document,9,Confirmation of grant,intermediate,FORM+DATA,Formal/intermediate/weak grouping is an analyst convention.
+land_document_type_code_first,i06 land document,10,Share certificates,intermediate,FORM+DATA,Formal/intermediate/weak grouping is an analyst convention.
+land_document_type_code_first,i06 land document,11,Allotment letters,intermediate,FORM+DATA,Formal/intermediate/weak grouping is an analyst convention.
+land_document_type_code_first,i06 land document,12,Sale agreement,weak,FORM+DATA,Formal/intermediate/weak grouping is an analyst convention.
+land_document_type_code_first,i06 land document,13,Rental agreement,weak,FORM+DATA,Formal/intermediate/weak grouping is an analyst convention.
+land_document_type_code_first,i06 land document,14,None,none,FORM+DATA,Formal/intermediate/weak grouping is an analyst convention.
+land_document_type_code_first,i06 land document,15,Don't know,unknown,FORM+DATA,Formal/intermediate/weak grouping is an analyst convention.
+land_document_type_code_first,i06 land document,96,Other,unknown,FORM+DATA,Formal/intermediate/weak grouping is an analyst convention.
+household_tenure_priority_code,d12 tenure,1,Owns,owner,FORM+DATA,Form + training manual D12.
+household_tenure_priority_code,d12 tenure,2,Pays rent/lease,renter,FORM+DATA,Form + training manual D12.
+household_tenure_priority_code,d12 tenure,3,"No rent, with consent of owner",rent_free,FORM+DATA,Form + training manual D12.
+household_tenure_priority_code,d12 tenure,4,"No rent, squatting",squatter,FORM+DATA,Form + training manual D12.
+household_raw__k02,k02 written tenancy agreement,1,"Yes, written agreement",written,FORM+DATA,Direction now confirmed by the form (no inference needed).
+household_raw__k02,k02 written tenancy agreement,2,No written agreement,none,FORM+DATA,Direction now confirmed by the form (no inference needed).
+household_raw__d19,d19 (form C17) dwelling adequate,0,"No, not adequate",inadequate,FORM+DATA,"Code 0 is the only group asked the barriers block d20 (100% vs 0%), and the form skips barriers for Yes answers."
+household_raw__d19,d19 (form C17) dwelling adequate,1,"Yes, adequate",adequate,FORM+DATA,"Code 0 is the only group asked the barriers block d20 (100% vs 0%), and the form skips barriers for Yes answers."
+household_raw__d19,d19 (form C17) dwelling adequate,2,"Yes, for now",adequate_for_now,FORM+DATA,"Code 0 is the only group asked the barriers block d20 (100% vs 0%), and the form skips barriers for Yes answers."
+household_raw__d20_*,d20_1..10 barriers (form C18),1,High cost of rent,affordability,FORM_ONLY,Self-reported barriers asked only when d19=0. Column suffix = code. Tier is the analyst grouping.
+household_raw__d20_*,d20_1..10 barriers (form C18),2,High cost of land,affordability,FORM_ONLY,Self-reported barriers asked only when d19=0. Column suffix = code. Tier is the analyst grouping.
+household_raw__d20_*,d20_1..10 barriers (form C18),3,Lack of valid legal ownership of land documentation,tenure,FORM_ONLY,Self-reported barriers asked only when d19=0. Column suffix = code. Tier is the analyst grouping.
+household_raw__d20_*,d20_1..10 barriers (form C18),4,Don't qualify for a loan,finance,FORM_ONLY,Self-reported barriers asked only when d19=0. Column suffix = code. Tier is the analyst grouping.
+household_raw__d20_*,d20_1..10 barriers (form C18),5,High cost of materials,affordability,FORM_ONLY,Self-reported barriers asked only when d19=0. Column suffix = code. Tier is the analyst grouping.
+household_raw__d20_*,d20_1..10 barriers (form C18),6,High interest rates on loan/mortgage,finance,FORM_ONLY,Self-reported barriers asked only when d19=0. Column suffix = code. Tier is the analyst grouping.
+household_raw__d20_*,d20_1..10 barriers (form C18),7,Houses too costly to buy,affordability,FORM_ONLY,Self-reported barriers asked only when d19=0. Column suffix = code. Tier is the analyst grouping.
+household_raw__d20_*,d20_1..10 barriers (form C18),8,Low income,affordability,FORM_ONLY,Self-reported barriers asked only when d19=0. Column suffix = code. Tier is the analyst grouping.
+household_raw__d20_*,d20_1..10 barriers (form C18),9,Proximity to basic amenities,location,FORM_ONLY,Self-reported barriers asked only when d19=0. Column suffix = code. Tier is the analyst grouping.
+household_raw__d20_*,d20_1..10 barriers (form C18),10,Not interested in moving,preference,FORM_ONLY,Self-reported barriers asked only when d19=0. Column suffix = code. Tier is the analyst grouping.
+dwelling_area_unit_code,d11 floor-area unit flag,1,Square metres,sqm,DATA_ANCHORED,"Form and manual say square metres only. Data test: code 2 values are about 6x code 1 at every room count; as sqm code 2 implies 115 sqm per room (impossible), as sqft about 11 sqm per room. Keep the conversion and keep the KNBS confirmation note."
+dwelling_area_unit_code,d11 floor-area unit flag,2,Square feet (convert x0.092903),sqft,DATA_ANCHORED,"Form and manual say square metres only. Data test: code 2 values are about 6x code 1 at every room count; as sqm code 2 implies 115 sqm per room (impossible), as sqft about 11 sqm per room. Keep the conversion and keep the KNBS confirmation note."
+dwelling_aggregate__dw_d11_2_unresolved,d11_2 two-level flag,1,Level 1 (23%),unresolved,UNRESOLVED,Does NOT change the value scale (tested: medians per room 17 vs 20 and 120 vs 112). Likely the form measured/approximated box; direction unconfirmed. Do not use for conversion.
+dwelling_aggregate__dw_d11_2_unresolved,d11_2 two-level flag,2,Level 2 (77%),unresolved,UNRESOLVED,Does NOT change the value scale (tested: medians per room 17 vs 20 and 120 vs 112). Likely the form measured/approximated box; direction unconfirmed. Do not use for conversion.
+household_raw__g03,g03 access road type,1,Bitumen,paved,FORM+DATA,Old extraction called g03 total income and g02 pays rent. Both were wrong: they are transport items.
+household_raw__g03,g03 access road type,2,Paved/cabro,paved,FORM+DATA,Old extraction called g03 total income and g02 pays rent. Both were wrong: they are transport items.
+household_raw__g03,g03 access road type,3,Gravel/murram,unpaved,FORM+DATA,Old extraction called g03 total income and g02 pays rent. Both were wrong: they are transport items.
+household_raw__g03,g03 access road type,4,Earth,unpaved,FORM+DATA,Old extraction called g03 total income and g02 pays rent. Both were wrong: they are transport items.

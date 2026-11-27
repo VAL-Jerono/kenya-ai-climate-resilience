@@ -1,0 +1,68 @@
+column_name,code,label
+county_code,1,Mombasa
+county_code,2,Kwale
+county_code,3,Kilifi
+county_code,4,Tana River
+county_code,5,Lamu
+county_code,6,Taita-Taveta
+county_code,7,Garissa
+county_code,8,Wajir
+county_code,9,Mandera
+county_code,10,Marsabit
+county_code,11,Isiolo
+county_code,12,Meru
+county_code,13,Tharaka-Nithi
+county_code,14,Embu
+county_code,15,Kitui
+county_code,16,Machakos
+county_code,17,Makueni
+county_code,18,Nyandarua
+county_code,19,Nyeri
+county_code,20,Kirinyaga
+county_code,21,Murang'a
+county_code,22,Kiambu
+county_code,23,Turkana
+county_code,24,West Pokot
+county_code,25,Samburu
+county_code,26,Trans Nzoia
+county_code,27,Uasin Gishu
+county_code,28,Elgeyo-Marakwet
+county_code,29,Nandi
+county_code,30,Baringo
+county_code,31,Laikipia
+county_code,32,Nakuru
+county_code,33,Narok
+county_code,34,Kajiado
+county_code,35,Kericho
+county_code,36,Bomet
+county_code,37,Kakamega
+county_code,38,Vihiga
+county_code,39,Bungoma
+county_code,40,Busia
+county_code,41,Siaya
+county_code,42,Kisumu
+county_code,43,Homa Bay
+county_code,44,Migori
+county_code,45,Kisii
+county_code,46,Nyamira
+county_code,47,Nairobi
+residence_stratum_code,1,Non-urban stratum
+residence_stratum_code,2,Urban stratum
+is_urban_household,0,Rural
+is_urban_household,1,Urban
+owns_land,0,Does not own land
+owns_land,1,Owns land
+is_female_headed_hh,0,Not female-headed
+is_female_headed_hh,1,Female-headed
+any_member_with_disability,0,No member flagged by export
+any_member_with_disability,1,At least one member flagged by export
+dwelling_has_electricity,0,No
+dwelling_has_electricity,1,Yes
+dwelling_has_piped_water,0,No
+dwelling_has_piped_water,1,Yes
+dwelling_has_air_conditioning,0,No
+dwelling_has_air_conditioning,1,Yes
+household_tenure_priority_code,1,Owns
+household_tenure_priority_code,2,Pays rent/lease
+household_tenure_priority_code,3,"No rent, with consent of owner"
+household_tenure_priority_code,4,"No rent, squatting"
